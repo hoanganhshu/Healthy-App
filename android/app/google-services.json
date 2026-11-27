@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "840583291457",
+    "project_id": "ai-food-calo-flutter",
+    "storage_bucket": "ai-food-calo-flutter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:840583291457:android:6c155b43a3fd3586e45cc0",
+        "android_client_info": {
+          "package_name": "com.nutriai.calorie.counter.food.tracker.diet.ai_food_calo_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "YOUR_FIREBASE_API_KEY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

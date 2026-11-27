@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0dip" height="18.0dip" viewBox="0 0 24.0 18.0">
+  <path d="M24 0H0v17.14h24V0Z" fill="#e92b2b"/>
+  <path d="M0 17.14h8.57V0H0v17.14Z" fill="#32ab45"/>
+  <path d="M8.57 6C7.15 6 6 7.15 6 8.57s1.15 2.57 2.57 2.57 2.57-1.15 2.57-2.57S10 6 8.57 6ZM5.14 8.57c0-1.9 1.54-3.43 3.43-3.43 1.9 0 3.43 1.54 3.43 3.43 0 1.9-1.54 3.43-3.43 3.43-1.9 0-3.43-1.54-3.43-3.43Z" fill="#ffe70e" fill-rule="evenodd"/>
+  <path d="M10.41 11.02L6.12 6.73l0.61-0.6 4.29 4.28-0.6 0.6Z" fill="#ffe70e" fill-rule="evenodd"/>
+  <path d="M8.14 11.6V5.54H9v6.06H8.14Z" fill="#ffe70e" fill-rule="evenodd"/>
+  <path d="M5.57 8.17h6.06v0.86H5.57V8.17Z" fill="#ffe70e" fill-rule="evenodd"/>
+  <path d="M6.73 11.02l4.29-4.29-0.6-0.6-4.3 4.28 0.61 0.6Z" fill="#ffe70e" fill-rule="evenodd"/>
+  <path d="M9.86 6.86H7.29c-0.24 0-0.43 0.19-0.43 0.43V9c0 0.95 0.76 1.71 1.71 1.71S10.3 9.95 10.3 9V7.29c0-0.24-0.2-0.43-0.43-0.43Z" fill="#e92b2b"/>
+  <path d="M9.43 7.71H7.7V9c0 0.47 0.39 0.86 0.86 0.86 0.48 0 0.86-0.39 0.86-0.86V7.71Z" fill="#fbfbfb"/>
+
+</svg>

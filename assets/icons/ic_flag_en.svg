@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0dip" height="16.0dip" viewBox="0 0 24.0 16.0">
+  <path d="M24 0H0v16h24V0Z" fill="#f0f0f0"/>
+  <path d="M13.5 0h-3v6.5H0v3h10.5V16h3V9.5H24v-3H13.5V0Z" fill="#d80027"/>
+  <path d="M18.46 10.78L24 13.86v-3.08h-5.54Z" fill="#0052b4"/>
+  <path d="M14.6 10.78L24 16v-1.48l-6.73-3.74H14.6Z" fill="#0052b4"/>
+  <path d="M21.5 16l-6.9-3.83V16h6.9Z" fill="#0052b4"/>
+  <path d="M14.6 10.78L24 16v-1.48l-6.73-3.74H14.6Z" fill="#f0f0f0"/>
+  <path d="M14.6 10.78L24 16v-1.48l-6.73-3.74H14.6Z" fill="#d80027"/>
+  <path d="M4.23 10.78L0 13.13v-2.35h4.23Z" fill="#0052b4"/>
+  <path d="M9.4 11.45V16H1.2l8.2-4.55Z" fill="#0052b4"/>
+  <path d="M6.74 10.78L0 14.52V16l9.4-5.22H6.73Z" fill="#d80027"/>
+  <path d="M5.54 5.22L0 2.14v3.08h5.54Z" fill="#0052b4"/>
+  <path d="M9.4 5.22L0 0v1.48l6.74 3.74h2.65Z" fill="#0052b4"/>
+  <path d="M2.5 0l6.9 3.83V0H2.5Z" fill="#0052b4"/>
+  <path d="M9.4 5.22L0 0v1.48l6.74 3.74h2.65Z" fill="#f0f0f0"/>
+  <path d="M9.4 5.22L0 0v1.48l6.74 3.74h2.65Z" fill="#d80027"/>
+  <path d="M19.77 5.22L24 2.87v2.35h-4.23Z" fill="#0052b4"/>
+  <path d="M14.6 4.55V0h8.2l-8.2 4.55Z" fill="#0052b4"/>
+  <path d="M17.27 5.22L24 1.48V0l-9.4 5.22h2.67Z" fill="#d80027"/>
+
+</svg>
